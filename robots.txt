@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thetravelsage.in/sitemap.xml
+
+# Crawl-delay can be added if needed for low-resource servers:
+# Crawl-delay: 10
